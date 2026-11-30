@@ -10,7 +10,7 @@
   (EasyOCR은 장식 글꼴에서 신뢰도 0.0으로 실패해서 교체함)
 - 번역: 구글 번역 gtx 엔드포인트 직접 호출 (연결 재사용, 평시 ~200ms)
 - 화면 캡처: mss / 오버레이: tkinter
-- ⚠️ paddle은 CUDA 11.8 빌드(cuDNN 8), torch는 CUDA 12.6 빌드(cuDNN 9)를 써야
+- paddle은 CUDA 11.8 빌드(cuDNN 8), torch는 CUDA 12.6 빌드(cuDNN 9)를 써야
   DLL 충돌이 없음. 코드에서 torch → paddleocr → paddle 순서로 import해야 함
 
 ## VS Code에서 여는 법
@@ -42,5 +42,5 @@
 
 ## 다음 단계 (로드맵)
 
-1. ✅ 화면 자막 OCR → 번역 오버레이
+1. 화면 자막 OCR → 번역 오버레이
 2. 공식 한국어 자막 콘텐츠에서 정답 쌍 수집 → 소형 로컬 모델 QLoRA 파인튜닝 (구어체)

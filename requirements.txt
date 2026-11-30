@@ -1,0 +1,9 @@
+# GPU PyTorch (paddle과의 cuDNN DLL 충돌 방지를 위해 반드시 cu126 빌드):
+#   pip install torch==2.7.1 torchvision==0.22.1 --index-url https://download.pytorch.org/whl/cu126
+# GPU PaddlePaddle (cuDNN 8을 쓰는 cu118 빌드 — torch의 cuDNN 9와 이름이 달라 충돌 없음):
+#   pip install paddlepaddle-gpu -i https://www.paddlepaddle.org.cn/packages/stable/cu118/
+paddleocr
+opencv-python
+mss
+deep-translator
+pillow
